@@ -1,0 +1,20 @@
+# Environnements
+venv/
+myvenv/
+__pycache__/
+*.pyc
+
+# Données (Trop lourdes pour GitHub)
+data_lake/
+data/
+database/
+*.csv
+*.json
+*.parquet
+*.db
+
+# Executables (MinIO est trop lourd !)
+minio.exe
+
+# Secrets
+.env
